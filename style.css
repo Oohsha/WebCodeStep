@@ -1,0 +1,317 @@
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  color: #233933;
+  background: #edf0e7 url("images/page-background.png") center / cover fixed;
+  font: 16px/1.55 "Malgun Gothic", sans-serif;
+}
+
+a, button {
+  font: inherit;
+}
+
+a {
+  color: #205c4c;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: .55;
+}
+
+button:focus-visible, a:focus-visible, textarea:focus-visible {
+  outline: 3px solid #ae682b;
+  outline-offset: 3px;
+}
+
+.top {
+  max-width: 1140px;
+  min-height: 82px;
+  padding: 16px 24px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.logo {
+  color: #234a3e;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.tabs a, .nums button {
+  padding: 7px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tabs .on, .nums .on {
+  color: white;
+  background: #286a58;
+}
+
+.home, .game {
+  max-width: 1092px;
+  margin: 16px auto 42px;
+  border: 1px solid #cbd4c8;
+  border-radius: 12px;
+  background: #fffefa;
+  box-shadow: 0 4px 0 #dfe5d9;
+}
+
+.home {
+  padding: 30px;
+}
+
+.title {
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.info {
+  margin: 6px 0 22px;
+  color: #52645d;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  min-height: 110px;
+  padding: 15px 16px;
+  border: 1px solid #bed0c5;
+  border-radius: 8px;
+  color: #263e35;
+  background: #f4f7ef;
+  text-decoration: none;
+}
+
+.card:hover {
+  background: #e8f1e8;
+}
+
+.card b {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.card span {
+  display: block;
+  font-size: 14px;
+  color: #52645d;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.left, .right {
+  min-width: 0;
+}
+
+.back {
+  font-size: 14px;
+}
+
+.step {
+  margin: 7px 0;
+  font-size: 14px;
+  color: #52645d;
+}
+
+.nums, .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.nums button {
+  min-width: 42px;
+  padding: 4px 8px;
+}
+
+h1 {
+  margin: 12px 0 5px;
+  font-size: 24px;
+}
+
+.task {
+  margin-bottom: 8px;
+}
+
+.help {
+  margin: 8px 0 10px;
+  padding: 10px 12px;
+  border: 1px solid #d5dfd5;
+  border-radius: 6px;
+  background: #f3f6ed;
+}
+
+.help .tip {
+  white-space: pre-line;
+}
+
+.help .example {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 14px/1.5 Consolas, monospace;
+  margin-top: 8px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 186px;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #152b2d;
+  border-radius: 7px;
+  background: #20343b;
+  color: #fdf0c9;
+  font: 15px/1.5 Consolas, monospace;
+  tab-size: 2;
+}
+
+button {
+  padding: 7px 12px;
+  border: 1px solid #286a58;
+  border-radius: 6px;
+  background: #286a58;
+  color: white;
+}
+
+button:hover:not(:disabled) {
+  filter: brightness(.92);
+}
+
+button.line, .help-btn, .nums button {
+  color: #235b4a;
+  border-color: #bfd0c6;
+  background: #f4f8f0;
+}
+
+.nums button.on {
+  background: #286a58;
+  color: white;
+}
+
+.help-btn {
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.msg {
+  min-height: 25px;
+  margin-top: 9px;
+}
+
+.msg.good {
+  color: #246544;
+  font-weight: bold;
+}
+
+.msg.bad {
+  color: #aa302c;
+}
+
+.room {
+  min-height: 355px;
+  padding: 16px 16px 75px;
+  background: #edddbf url("images/workshop-background.png") center / cover;
+  border: 2px solid #29423d;
+  border-radius: 8px;
+}
+
+.room-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.room-top button {
+  font-size: 14px;
+}
+
+.view {
+  display: block;
+  width: 100%;
+  height: 286px;
+  background: #fff9e8;
+  border: 2px solid #41584f;
+  border-radius: 6px;
+}
+
+@media (max-width: 1140px) {
+  .home, .game {
+    margin-right: 16px;
+    margin-left: 16px;
+  }
+}
+
+@media (max-width: 740px) {
+  .game {
+    grid-template-columns: 1fr;
+    padding: 17px;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 430px) {
+  .top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    padding-bottom: 4px;
+  }
+  .home {
+    padding: 16px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    min-height: 0;
+  }
+}

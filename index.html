@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>webCodeStep</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="top">
+    <a class="logo" href="#html">webCodeStep</a>
+    <nav class="tabs">
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#js">JavaScript</a>
+    </nav>
+  </div>
+
+  <div class="home">
+    <div class="title">단계 선택</div>
+    <div class="info" role="status">문제 불러오는중</div>
+    <div class="cards"></div>
+  </div>
+
+  <div class="game" hidden>
+    <div class="left">
+      <a class="back" href="#html">전체 단계</a>
+      <div class="step"></div>
+      <div class="nums">
+        <button type="button" onclick="pickQuestion(0)">1</button>
+        <button type="button" onclick="pickQuestion(1)">2</button>
+        <button type="button" onclick="pickQuestion(2)">3</button>
+      </div>
+      <h1></h1>
+      <div class="task"></div>
+      <button class="help-btn" type="button" onclick="showHelp()" aria-expanded="false">사용법 보기</button>
+      <div class="help" hidden>
+        <div class="tip"></div>
+        <div class="example"></div>
+      </div>
+      <label for="code">내 코드</label>
+      <textarea id="code" oninput="changeCode()" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="buttons">
+        <button type="button" onclick="runCode()">실행</button>
+        <button class="line" type="button" onclick="resetCode()">코드 초기화</button>
+        <button class="next" type="button" onclick="nextPage()" disabled>다음 문제</button>
+        <button class="line sample" type="button" onclick="showSample()" hidden>풀이 예시 보기</button>
+      </div>
+      <div class="msg" role="status"></div>
+    </div>
+
+    <div class="right">
+      <div class="room">
+        <div class="room-top">
+          <span>미리보기</span>
+          <button class="line" type="button" onclick="showGoal()">목표 보기</button>
+        </div>
+        <iframe class="view" sandbox="allow-scripts" title="코드 실행 결과"></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

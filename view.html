@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>작업실 미리보기</title>
+  <link rel="stylesheet" href="view.css">
+  <script src="view.js" defer></script>
+</head>
+<body>
+  <div id="show"></div>
+
+  <div class="sign-box box board stamp sign" hidden>작업실 표지</div>
+  <div class="part-box box board stamp crate" hidden>부품 상자</div>
+
+  <div class="colors" hidden>
+    <div class="box">
+      <div class="red stamp bulb">전구</div>
+      <div class="blue stamp screw">나사</div>
+    </div>
+    <div class="red out stamp crate">예비 부품</div>
+  </div>
+
+  <div class="layout box lay" hidden>
+    <div class="part stamp parcel">A</div>
+    <div class="part stamp battery">B</div>
+    <div class="part stamp bulb">C</div>
+    <div class="part stamp tool">D</div>
+  </div>
+
+  <div class="machine" hidden>
+    <b class="head stamp robot">로봇 작업대</b>
+    <button id="go" type="button">메뉴</button>
+    <div id="text" class="menu" hidden>
+      <div class="stamp bulb">전구</div>
+      <div class="stamp screw">나사</div>
+      <div class="stamp tape">테이프</div>
+    </div>
+  </div>
+</body>
+</html>
